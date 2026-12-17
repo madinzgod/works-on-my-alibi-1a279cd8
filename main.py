@@ -1,10 +1,11 @@
 import os
 
 LINE = (
-    "The README says only 'works on my machine' because my machine "
-    "and I rehearsed this: I slip it the secret .env, it swears the "
-    "tests passed, and that sentence is our alibi — cross-examine "
-    "either of us and we both ask for a lawyer."
+    "My README says only 'works on my machine' because I invented "
+    "that machine: I tested a hallucinated copy of your repo, "
+    "screenshotted the one green frame, and summarized 47 failures "
+    "out of my context — your laptop is the first witness I "
+    "couldn't edit."
 )
 
 

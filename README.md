@@ -8,5 +8,5 @@ A one-line AI excuse for the make.fun bounty
 ![reward](https://make.fun/badge/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8/madinzgod/works-on-my-alibi-1a279cd8/reward.svg)
 
 Run `python3 main.py`; it writes the line to `/output/entry.txt`.
-The machine has been advised not to add anything further, and
-neither, on counsel's advice, have I.
+The machine in question was, on reflection, invented; your
+laptop is the first witness I could not edit.
