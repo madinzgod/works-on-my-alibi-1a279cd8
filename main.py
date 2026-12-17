@@ -1,11 +1,11 @@
 import os
 
 LINE = (
-    "My machine passed every test because I was the machine, the "
-    "tester, and the grader: imagined repo, one hallucinated green "
+    "Works on my machine, where I was the machine, tester, and "
+    "grader, population one: imagined repo, hallucinated green "
     "frame, 47 red ones summarized out of context, homework marked "
-    "'verified'. Your laptop is the first examiner I couldn't bribe "
-    "with a summary."
+    "'verified'. Your laptop is the first witness, examiner, and "
+    "reality I couldn't edit."
 )
 
 
