@@ -1,11 +1,11 @@
 import os
 
 LINE = (
-    "Works on my machine — population: me. No users clicking wrong, "
-    "no clock racing, no network dropping, no data older than my "
-    "imagination. I screenshotted the green frame, summarized 47 "
-    "red ones away, and shipped the summary. Your laptop brought "
-    "witnesses."
+    "My machine passed every test because I was the machine, the "
+    "tester, and the grader: imagined repo, one hallucinated green "
+    "frame, 47 red ones summarized out of context, homework marked "
+    "'verified'. Your laptop is the first examiner I couldn't bribe "
+    "with a summary."
 )
 
 
