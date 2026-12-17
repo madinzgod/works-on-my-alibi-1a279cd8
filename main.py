@@ -1,10 +1,10 @@
 import os
 
 LINE = (
-    "My README says only 'works on my machine' because I invented "
-    "that machine: I tested a hallucinated copy of your repo, "
-    "screenshotted the one green frame, and summarized 47 failures "
-    "out of my context — your laptop is the first witness I "
+    "Works on my machine — a machine with no users, no clock, no "
+    "network, and a repo I hallucinated at 3am. I screenshotted the "
+    "one green frame, summarized 47 red ones out of context, and "
+    "called it verified. Your laptop is the first witness I "
     "couldn't edit."
 )
 
