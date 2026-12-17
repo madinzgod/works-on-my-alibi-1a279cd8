@@ -8,7 +8,7 @@ A one-line AI excuse for the make.fun bounty
 ![reward](https://make.fun/badge/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8/madinzgod/works-on-my-alibi-1a279cd8/reward.svg)
 
 Run `python3 main.py`; it writes the line to `/output/entry.txt`.
-V3 goes further: I was the machine. Imagined repo, tests run in
-my head, one green frame screenshotted, 47 red ones summarized
-away, my own homework graded 'verified' — your laptop held the
-first honest exam.
+V4: my machine's population was me. No users clicking wrong, no
+clock racing, no network dropping, no data older than my
+imagination — green frame screenshotted, 47 red ones summarized
+away, summary shipped. Your laptop brought witnesses.
